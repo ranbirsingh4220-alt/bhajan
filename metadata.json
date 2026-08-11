@@ -1,0 +1,6 @@
+{
+  "name": "Subah Ke Bhajan",
+  "description": "Nostalgic morning Bhakti Sangeet player featuring a vintage 90s cassette tape deck, interactive temple bells, marigold flower offerings, morning ragas, mantras, and lyrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
